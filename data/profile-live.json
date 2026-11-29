@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:36:07.276Z",
+  "generatedAt": "2026-11-29T15:37:34.494Z",
   "owner": "avivlyweb",
   "source": "GitHub public repos API",
   "totalPublicRepos": 35,
@@ -34,7 +34,7 @@
       "stars": 0,
       "language": null,
       "signal": "care",
-      "signalScore": 1027.6462005092594,
+      "signalScore": 1026.6451910416667,
       "highlight": "described",
       "matchedKeywords": [
         "care"
@@ -50,7 +50,7 @@
       "stars": 0,
       "language": "TypeScript",
       "signal": "recent public work",
-      "signalScore": 1025.9343718055557,
+      "signalScore": 1024.933362337963,
       "highlight": "described",
       "matchedKeywords": []
     },
@@ -64,7 +64,7 @@
       "stars": 0,
       "language": "Python",
       "signal": "recent public work",
-      "signalScore": 1009.2015014351852,
+      "signalScore": 1008.2004919675926,
       "highlight": "quiet",
       "matchedKeywords": []
     },
@@ -78,7 +78,7 @@
       "stars": 0,
       "language": "HTML",
       "signal": "recent public work",
-      "signalScore": 999.0254944907407,
+      "signalScore": 998.0244850231481,
       "highlight": "quiet",
       "matchedKeywords": []
     },
@@ -92,7 +92,7 @@
       "stars": 3,
       "language": "Python",
       "signal": "pubmed, research",
-      "signalScore": 897.7784111574074,
+      "signalScore": 896.7774016898148,
       "highlight": "described",
       "matchedKeywords": [
         "pubmed",
@@ -110,7 +110,7 @@
       "stars": 0,
       "language": "Python",
       "signal": "pubmed, research",
-      "signalScore": 851.274429675926,
+      "signalScore": 850.2734202083334,
       "highlight": "described",
       "matchedKeywords": [
         "pubmed",
